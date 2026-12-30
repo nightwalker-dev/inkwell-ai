@@ -58,3 +58,12 @@ Open **http://localhost:5173** in your browser.
 cd backend && .venv/bin/pytest
 cd frontend && npm run build
 ```
+
+---
+
+<div align="center">
+
+**Tags & Hashtags:**
+`#everythingaddyourself` `#inkwell` `#react` `#fastapi` `#python` `#typescript` `#aiwriting` `#arxiv`
+
+</div>
